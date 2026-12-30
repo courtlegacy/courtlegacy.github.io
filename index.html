@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Court Legacy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Court Legacy is an anime 5v5 basketball game in development. Play a quick game, live a career from high school to the pros, or run a club.">
+<meta property="og:title" content="Court Legacy">
+<meta property="og:description" content="An anime 5v5 basketball game in development.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://courtlegacy.github.io/">
+<meta property="og:image" content="https://courtlegacy.github.io/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1340b8">
+<link rel="icon" type="image/png" href="img/icon.png">
+<style>
+@font-face{font-family:Barlow Condensed;font-weight:500;src:url(fonts/BarlowCondensed-Medium.ttf);font-display:swap}
+@font-face{font-family:Barlow Condensed;font-weight:700;src:url(fonts/BarlowCondensed-Bold.ttf);font-display:swap}
+:root{color-scheme:dark;--blue:#1340b8;--night:#0a1f63;--yellow:#ffc21c;--ink:#05081c;--white:#fff}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;background:var(--night)}
+body{background:var(--blue);color:var(--white);font:500 20px/1.45 "Barlow Condensed","Arial Narrow",sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-weight:700;font-style:italic;text-transform:uppercase;line-height:1}
+h2{font-size:clamp(36px,5.4vw,60px)}
+h3{font-size:28px}
+p{max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.in{max-width:1240px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);padding:0 max(5vw,18px)}
+nav .in{display:flex;align-items:center;gap:26px;height:60px}
+nav a{text-decoration:none;font-weight:700;display:flex;align-items:center;height:60px}
+nav a:hover{color:var(--yellow)}
+nav .home{margin-right:auto;font-size:26px;font-style:italic;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:8px 30px;font-size:24px;font-weight:700;font-style:italic;text-transform:uppercase;text-decoration:none;background:var(--yellow);color:var(--ink);transform:skewX(-9deg);box-shadow:6px 6px 0 var(--ink)}
+.btn.alt{background:var(--white)}
+.btn:hover{background:var(--ink);color:var(--yellow)}
+.hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hero img{width:100%;height:auto}
+.intro{background:var(--ink);padding-block:clamp(32px,4vw,52px)}
+.intro .in{display:flex;flex-wrap:wrap;gap:26px 48px;align-items:center;justify-content:space-between}
+.intro p{font-size:clamp(22px,2.4vw,28px);line-height:1.3;flex:1 1 420px}
+.go{display:flex;flex-wrap:wrap;gap:20px}
+.film video{width:100%;aspect-ratio:16/9;background:var(--ink);margin-top:28px;box-shadow:12px 12px 0 var(--ink)}
+.modes{background:var(--night)}
+.mode{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:52px}
+.mode:nth-of-type(even) img{order:2}
+.mode img{width:100%;box-shadow:10px 10px 0 var(--ink)}
+.mode p{margin-top:12px}
+.feel{background:var(--yellow);color:var(--ink)}
+.feel ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 56px;margin-top:34px}
+.feel li p{margin-top:6px}
+.join .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:40px;align-items:center}
+.join p{margin:16px 0 28px}
+.join img{width:100%}
+footer{background:var(--ink);padding:28px max(5vw,18px);font-size:18px}
+@media(max-width:760px){
+ nav .in{gap:18px}nav .sec{display:none}
+ .hero h1{position:static;width:auto;height:auto;clip-path:none;overflow:visible;padding:28px 18px 24px;font-size:clamp(64px,22vw,120px);line-height:.88;background:var(--blue)}
+ .hero h1 b{color:var(--yellow);display:block}
+ .mode,.join .in{grid-template-columns:minmax(0,1fr)}
+ .mode:nth-of-type(even) img{order:0}
+ .feel ul{grid-template-columns:minmax(0,1fr)}
+ .join img{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="in">
+ <a class="home" href="#top">Court Legacy</a>
+ <a class="sec" href="#trailer">Trailer</a>
+ <a class="sec" href="#modes">Modes</a>
+ <a class="sec" href="#court">On the court</a>
+ <a href="https://discord.gg/nGw3qNYuRx">Discord</a>
+</div></nav>
+
+<header class="hero" id="top">
+ <h1>Court <b>Legacy</b></h1>
+ <picture>
+  <source media="(max-width:760px)" srcset="img/hero-phone.jpg">
+  <img src="img/hero.jpg" width="2400" height="800" alt="Three anime basketball players in black, red and teal uniforms, over blue and yellow paint strokes">
+ </picture>
+</header>
+
+<section class="band intro"><div class="in">
+ <p>An anime 5v5 basketball game. Take a high school senior all the way to the pros, run a club, or just hoop. In development now for iPhone, Android and Windows.</p>
+ <div class="go">
+  <a class="btn" href="https://discord.gg/nGw3qNYuRx">Join the Discord</a>
+  <!-- Patreon: put the address in href and remove "hidden" -->
+  <a class="btn alt" id="support" href="#" hidden style="display:none">Support the game</a>
+ </div>
+</div></section>
+
+<section class="band film" id="trailer"><div class="in">
+ <h2>Watch the trailer</h2>
+ <video controls playsinline preload="none" poster="img/share.jpg"><source src="video/trailer.mp4" type="video/mp4"></video>
+</div></section>
+
+<section class="band modes" id="modes"><div class="in">
+ <h2>Pick how you play</h2>
+ <article class="mode">
+  <img src="img/career.jpg" width="1280" height="720" loading="lazy" alt="Career screen with the season opener, Gulls against Stallions">
+  <div><h3>Career</h3><p>Build your player and choose one of ten backstories. Finish high school, pick a college offer, hear your name at the draft, then chase titles until you retire. What you say changes how people treat you.</p></div>
+ </article>
+ <article class="mode">
+  <img src="img/gm.jpg" width="1280" height="720" loading="lazy" alt="Franchise selection screen showing 30 clubs with their emblems and ratings">
+  <div><h3>GM mode</h3><p>Take over one of 30 clubs. Set the lineup, make trades, stay under the cap, scout prospects and draft the next star.</p></div>
+ </article>
+ <article class="mode">
+  <img src="img/menu.jpg" width="1280" height="720" loading="lazy" alt="Main menu on a brick wall with the words Run it painted behind a player">
+  <div><h3>Quick play and All-Star Weekend</h3><p>Choose two teams and tip off, or enter the All-Star events. You can also make your own leagues.</p></div>
+ </article>
+</div></section>
+
+<section class="band feel" id="court"><div class="in">
+ <h2>On the court</h2>
+ <ul>
+  <li><h3>Timing decides the shot</h3><p>Release in the green and it goes in. Ratings, tired legs and a hand in your face make the green smaller.</p></li>
+  <li><h3>A ball that really bounces</h3><p>Every dribble is physics, not a loop. Link crossovers, behind-the-backs, spins and step backs into your own combos.</p></li>
+  <li><h3>Your own style</h3><p>Pick your jump shot, layup, dunk and celebration. There are 32 hairstyles and plenty of gear too.</p></li>
+  <li><h3>Play your way</h3><p>Touch, Xbox controller or mouse and keyboard.</p></li>
+ </ul>
+</div></section>
+
+<section class="band join"><div class="in">
+ <div><h2>Follow the build</h2>
+ <p>Court Legacy isn't out yet. The Discord gets new clips and updates first, and it's the place to tell me what to add.</p>
+ <a class="btn" href="https://discord.gg/nGw3qNYuRx">Join the Discord</a></div>
+ <img src="img/icon.png" width="512" height="512" loading="lazy" alt="Court Legacy icon">
+</div></section>
+
+<footer><div class="in">Court Legacy. All teams and players are fictional.</div></footer>
+</body>
+</html>
